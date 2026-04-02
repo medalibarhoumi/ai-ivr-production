@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# ML / AI stuff
+*.wav
+*.mp3
+*.bin
+*.pth
+__MACOSX/
+.DS_Store
+
+# Logs
+logs.txt
+*.log
+
+# Ollama / models
+ollama/
+
+# Temporary
+*.tmp
